@@ -1,5 +1,7 @@
 # Changelog — FlashCard Memory
 
+## 2026-11-24 — Mise à plat (v7.7, lot 4) : statut unique En production
+
 ## 2026-11-10 — Tri des projets (lot 5)
 - Critère et statut écrits pour les étapes A à D de la mission V2 (bloc STATUT) : A, B, D « En vérification », C « Planifiée »
 - CHANGELOG créé

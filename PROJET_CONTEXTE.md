@@ -1,10 +1,10 @@
 # Flashcard — Contexte projet
 
-## STATUT — fait foi pour les statuts (lu par Pilotage)
+## STATUT — fait foi pour les statuts (lu par Pilotage et par le tableau de mission)
 
 ```
 STATUT DU PROJET : En production
-MISSION : V2 (retours post-publication, 2026-09-10) — En implémentation
+MISSION : V2 (retours post-publication, 2026-09-10) — En attente
   Étape : A Base de données mère dans l'app — En vérification — critère : dans l'appli, j'ajoute une carte via « Mes cartes », j'importe ensuite un fichier Excel puis choisis « Ajouter » dans l'aperçu : ma carte est toujours là et les cartes du fichier s'ajoutent sans en supprimer ; « Ma base actuelle » exporte toutes mes cartes
   Étape : B Multi-langues — En vérification — critère : après import d'un fichier avec deux langues étrangères (colonne Langue), l'écran de paramétrage d'une partie propose les deux paires et une partie ne montre que les cartes de la paire choisie
   Étape : D Écran d'accueil pédagogique au premier lancement — En vérification — critère : au tout premier lancement (appli neuve ou données effacées) un écran d'explication s'affiche avant l'accueil ; aux lancements suivants il n'apparaît plus
