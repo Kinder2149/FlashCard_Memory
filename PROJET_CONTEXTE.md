@@ -15,6 +15,8 @@ IDÉES PARQUÉES :
 *(Bloc ajouté le 2026-10-30, validé par Kinder. Ordre prévu des chantiers : A, B, D, C. Tri du 2026-11-10 : statuts et critères d'étapes écrits d'après le plan V2 ci-dessous ; A, B et D sont codés, validation par Kinder à confirmer.)*
 
 ## Vision
+
+**Publié : Play Store depuis 09/2026** (production ; dernière mise à jour le 12/09/2026 ; Play Console, constat du 2026-11-28)
 Jeu mobile de flashcards pour réviser du vocabulaire. L'utilisateur saisit ses mots et traductions dans un Google Sheet qu'il remplit au quotidien ; l'application lit ce Sheet et génère une flashcard par correspondance. L'utilisateur joue ensuite des sessions de révision et suit son taux de réussite par carte.
 
 ## Principe de fonctionnement
