@@ -16,7 +16,7 @@ IDÉES PARQUÉES :
 
 ## Vision
 
-**Publié : Play Store depuis 09/2026** (production ; dernière mise à jour le 12/09/2026 ; Play Console, constat du 2026-11-28)
+**Publié : Play Store depuis le 28/08/2026** (production ; dernière mise à jour le 12/09/2026 ; Play Console, constat du 2026-11-28)
 Jeu mobile de flashcards pour réviser du vocabulaire. L'utilisateur saisit ses mots et traductions dans un Google Sheet qu'il remplit au quotidien ; l'application lit ce Sheet et génère une flashcard par correspondance. L'utilisateur joue ensuite des sessions de révision et suit son taux de réussite par carte.
 
 ## Principe de fonctionnement
