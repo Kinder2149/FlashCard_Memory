@@ -1,5 +1,9 @@
 # Changelog — FlashCard Memory
 
+## 2026-11-30 — Fiche remise d'aplomb (accord de Kinder : « Oui, corrige les fiches »)
+
+- Étape C « Planifiée » → « En vérification » : codée le 2026-09-11, présente dans la 1.1.0.
+
 ## 2026-11-28 — Statuts à jour (chantier final, étape 1)
 - Ligne « Publié » ajoutée en section d'identité (constat de la Play Console du 2026-11-28).
 
