@@ -4,15 +4,28 @@
 
 ```
 STATUT DU PROJET : En production
-MISSION : V2 (retours post-publication, 2026-09-10) — En attente
-  Étape : A Base de données mère dans l'app — En vérification — critère : dans l'appli, j'ajoute une carte via « Mes cartes », j'importe ensuite un fichier Excel puis choisis « Ajouter » dans l'aperçu : ma carte est toujours là et les cartes du fichier s'ajoutent sans en supprimer ; « Ma base actuelle » exporte toutes mes cartes
-  Étape : B Multi-langues — En vérification — critère : après import d'un fichier avec deux langues étrangères (colonne Langue), l'écran de paramétrage d'une partie propose les deux paires et une partie ne montre que les cartes de la paire choisie
-  Étape : D Écran d'accueil pédagogique au premier lancement — En vérification — critère : au tout premier lancement (appli neuve ou données effacées) un écran d'explication s'affiche avant l'accueil ; aux lancements suivants il n'apparaît plus
-  Étape : C Identité visuelle et organisation en blocs — En vérification (codée le 2026-09-11, dans la 1.1.0) — critère : sur chaque écran (Accueil, Mes cartes, Statistiques, Paramètres, Jeu), les contenus sont regroupés en blocs et la même identité visuelle (couleurs, titres, boutons) est reconnaissable d'un écran à l'autre, vérifié par captures
+MISSION : aucune
+REPRISE
+  Fait : V1 publiée sur le Play Store (2026-09). V2 ouverte après les retours du 2026-09-10 : étapes A, B, C et D codées, vérification par Kinder à confirmer.
+  Reste : validation par Kinder des étapes A, B, C et D de la V2 (détail et critères en section 9, backlog).
+  Prochaine action : Aucune : pas de mission ouverte (décision de Kinder, 2026-12-12) ; question gardée pour la prochaine réflexion : valider les étapes A, B, C et D de la V2 (critères en section 9), ou mettre la V2 en pause ?
+  Branche : aucune (pas de dépôt git, constat de l'audit du 2026-08-06)
+  Date : 2026-12-12
+SERVICES : section 2
 IDÉES PARQUÉES :
-  (aucune)
+  - aucune
 ```
-*(Bloc ajouté le 2026-10-30, validé par Kinder. Ordre prévu des chantiers : A, B, D, C. Tri du 2026-11-10 : statuts et critères d'étapes écrits d'après le plan V2 ci-dessous ; A, B et D sont codés, validation par Kinder à confirmer.)*
+
+## 2. SERVICES
+
+**Services** (R84 ; aucun service = écrire « aucun ». Jamais de clé ni de mot de passe ici)
+
+| Service | À quoi il sert | Outil d'accès (ligne de commande, Kinder, Chrome en lecture) | État de connexion (connecté, à connecter, à vérifier) et date |
+|---|---|---|---|
+| Google Sheets (lien partagé, lecture seule) | Source des cartes, lue par l'application | Kinder, Chrome en lecture | à vérifier |
+| Google Play Console | Publication sur le Play Store | Kinder | à vérifier (publié depuis le 28/08/2026, constat du 2026-11-28) |
+
+---
 
 ## Vision
 
@@ -120,3 +133,18 @@ Décisions actées (chantier A) :
 4. Créer `CHANGELOG.md` — absent malgré plusieurs décisions structurantes déjà actées (import Excel local, page d'aide U7…).
 5. Initialiser `graphify-out/` avant la prochaine mission de fond — 24 fichiers Dart, cohésion inter-couches (UI/Logique/Données) pas vérifiée outillée.
 6. Clarifier le statut de mise en ligne réelle : `flashcard-upload.jks` + assets Play Store présents suggèrent une publication proche ou déjà tentée — non documenté dans "Statut" (absent de ce fichier, qui n'a pas de section IDENTITÉ/Statut au format standard).
+
+---
+
+## 9. BACKLOG
+
+### Sorti du bloc STATUT le 2026-12-12
+
+MISSION : V2 (retours post-publication, 2026-09-10) — En attente
+  Étape : A Base de données mère dans l'app — En vérification — critère : dans l'appli, j'ajoute une carte via « Mes cartes », j'importe ensuite un fichier Excel puis choisis « Ajouter » dans l'aperçu : ma carte est toujours là et les cartes du fichier s'ajoutent sans en supprimer ; « Ma base actuelle » exporte toutes mes cartes
+  Étape : B Multi-langues — En vérification — critère : après import d'un fichier avec deux langues étrangères (colonne Langue), l'écran de paramétrage d'une partie propose les deux paires et une partie ne montre que les cartes de la paire choisie
+  Étape : D Écran d'accueil pédagogique au premier lancement — En vérification — critère : au tout premier lancement (appli neuve ou données effacées) un écran d'explication s'affiche avant l'accueil ; aux lancements suivants il n'apparaît plus
+  Étape : C Identité visuelle et organisation en blocs — En vérification (codée le 2026-09-11, dans la 1.1.0) — critère : sur chaque écran (Accueil, Mes cartes, Statistiques, Paramètres, Jeu), les contenus sont regroupés en blocs et la même identité visuelle (couleurs, titres, boutons) est reconnaissable d'un écran à l'autre, vérifié par captures
+IDÉES PARQUÉES :
+  (aucune)
+*(Bloc ajouté le 2026-10-30, validé par Kinder. Ordre prévu des chantiers : A, B, D, C. Tri du 2026-11-10 : statuts et critères d'étapes écrits d'après le plan V2 ci-dessous ; A, B et D sont codés, validation par Kinder à confirmer.)*
