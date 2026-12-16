@@ -1,6 +1,15 @@
-# Flashcard — Contexte projet
+# PROJET_CONTEXTE — FlashCard Memory
 
-## STATUT — fait foi pour les statuts (lu par Pilotage et par le tableau de mission)
+> Source de vérité absolue. Lire EN ENTIER avant toute action.
+> Toute décision qui contredit ce fichier est interdite.
+> Si une demande sort de ce cadre : poser UNE question avant d'agir.
+
+**Famille** : Perso
+**Dernière mise à jour** : 2026-12-16
+
+---
+
+## STATUT — fait foi pour les statuts (lu par Pilotage)
 
 ```
 STATUT DU PROJET : En production
@@ -9,14 +18,54 @@ REPRISE
   Fait : V1 publiée sur le Play Store (2026-09). V2 ouverte après les retours du 2026-09-10 : étapes A, B, C et D codées, vérification par Kinder à confirmer.
   Reste : validation par Kinder des étapes A, B, C et D de la V2 (détail et critères en section 9, backlog).
   Prochaine action : Aucune : pas de mission ouverte (décision de Kinder, 2026-12-12) ; question gardée pour la prochaine réflexion : valider les étapes A, B, C et D de la V2 (critères en section 9), ou mettre la V2 en pause ?
-  Branche : aucune (pas de dépôt git, constat de l'audit du 2026-08-06)
-  Date : 2026-12-12
+  Branche : master, dépôt Kinder2149/FlashCard_Memory
+  Date : 2026-12-16
 SERVICES : section 2
 IDÉES PARQUÉES :
   - aucune
 ```
 
-## 2. SERVICES
+---
+
+## 1. IDENTITÉ
+
+| Champ | Valeur |
+|---|---|
+| Nom | FlashCard Memory |
+| Famille | Perso |
+| Type | Mobile (Flutter, Android) |
+| Profil de design | à vérifier |
+| Objectif (1 phrase) | Réviser du vocabulaire par flashcards générées depuis un Google Sheet ou un fichier Excel. |
+| Statut | Voir le bloc STATUT en tête de fichier |
+| Publié | Play Store depuis le 2026-08-28 (version 1.1.0+3 dans `pubspec.yaml` ; Play Console, constat du 2026-11-28) |
+| Utilisateurs | Kinder et testeurs (à vérifier) |
+| Dernière mise à jour | 2026-12-16 |
+
+### Vision
+
+**Publié : Play Store depuis le 28/08/2026** (production ; dernière mise à jour le 12/09/2026 ; Play Console, constat du 2026-11-28)
+Jeu mobile de flashcards pour réviser du vocabulaire. L'utilisateur saisit ses mots et traductions dans un Google Sheet qu'il remplit au quotidien ; l'application lit ce Sheet et génère une flashcard par correspondance. L'utilisateur joue ensuite des sessions de révision et suit son taux de réussite par carte.
+
+### Principe de fonctionnement
+- Le Google Sheet est la source de vérité des correspondances. L'utilisateur le remplit.
+- L'application lit le Sheet, elle n'écrit jamais dedans. Elle garde les cartes et les statistiques en local.
+- À chaque mise à jour, l'application se cale sur l'état exact du Sheet.
+
+### Statut (texte d'origine)
+
+**V1 publiée sur le Play Store (2026-09).** Retours utilisateurs post-publication réceptionnés le 2026-09-10 → ouverture de la **V2** (voir section dédiée ci-dessous). La V1 reste la référence pour tout ce qui n'est pas explicitement changé en V2.
+
+---
+
+## 2. STACK ET SERVICES
+
+> Ce qui n'est pas listé ici ne peut pas être utilisé sans validation.
+
+**Frontend :** Flutter (Dart, SDK ^3.11.1), état avec `provider`, stockage local `shared_preferences`, lecture du Sheet par `http`, import Excel par `file_picker` et `excel` (relevé dans `pubspec.yaml` le 2026-12-16). Stack de référence : `STACK_STANDARD`.
+
+**Backend :** aucun.
+
+**Base de données :** stockage local sur l'appareil.
 
 **Services** (R84 ; aucun service = écrire « aucun ». Jamais de clé ni de mot de passe ici)
 
@@ -27,21 +76,11 @@ IDÉES PARQUÉES :
 
 ---
 
-## Vision
+## 4. FONCTIONNALITÉS
 
-**Publié : Play Store depuis le 28/08/2026** (production ; dernière mise à jour le 12/09/2026 ; Play Console, constat du 2026-11-28)
-Jeu mobile de flashcards pour réviser du vocabulaire. L'utilisateur saisit ses mots et traductions dans un Google Sheet qu'il remplit au quotidien ; l'application lit ce Sheet et génère une flashcard par correspondance. L'utilisateur joue ensuite des sessions de révision et suit son taux de réussite par carte.
+**✅ Stables** (ne pas toucher sans raison)
 
-## Principe de fonctionnement
-- Le Google Sheet est la source de vérité des correspondances. L'utilisateur le remplit.
-- L'application lit le Sheet, elle n'écrit jamais dedans. Elle garde les cartes et les statistiques en local.
-- À chaque mise à jour, l'application se cale sur l'état exact du Sheet.
-
-## Statut
-
-**V1 publiée sur le Play Store (2026-09).** Retours utilisateurs post-publication réceptionnés le 2026-09-10 → ouverture de la **V2** (voir section dédiée ci-dessous). La V1 reste la référence pour tout ce qui n'est pas explicitement changé en V2.
-
-## Périmètre V1 (figé, historique)
+### Périmètre V1 (figé, historique)
 
 Inclus :
 - Un seul onglet de langues : Français / Anglais.
@@ -67,7 +106,11 @@ Exclus de la V1 (certains levés en V2, voir plus bas) :
 - Répétition espacée (priorisation des cartes les moins réussies). Toujours exclu.
 - Taux de réussite pondéré sur les dernières tentatives. Toujours exclu.
 
-## Périmètre V2 (en cours, 2026-09-10)
+**🚧 En cours** (mission actuelle uniquement)
+
+Aucune mission ouverte. V2 : étapes A, B, C et D codées, validation par Kinder à confirmer (voir section 9).
+
+### Périmètre V2 (2026-09-10)
 
 Déclenché par des retours utilisateurs post-publication. Plan détaillé (missions, tests manuels) tenu en session Claude Code, pas dupliqué ici — ce fichier trace les décisions structurantes actées.
 
@@ -92,7 +135,28 @@ Décisions actées (chantier A) :
 - **A2** : une carte créée dans l'app reçoit un ID dans l'espace réservé `APP-n` (auto-incrément), distinct de l'espace des ID importés (`EN-42`…) — aucune collision possible avec un futur import.
 - **A4** : une carte dont l'ID commence par `APP-` n'est **jamais** supprimée par une synchronisation/import, même absente du fichier — un fichier importé ne connaît par construction jamais ces ID, donc les supprimer effacerait systématiquement tout ajout manuel. Les cartes venant d'un import précédent gardent le comportement V1 inchangé (le fichier réimporté fait foi sur son propre espace d'ID, suppression comprise). Pas de vrai « conflit de contenu » possible entre app et fichier tant qu'aucun fichier ne peut porter un ID `APP-` : le cas n'a donc pas eu besoin d'arbitrage plus poussé.
 
-## Décisions structurantes figées
+**❌ Bugs connus**
+- à vérifier (aucun relevé à la remise à plat du 2026-12-16)
+
+**Écart fiche / code relevé le 2026-12-16 (à vérifier)** : un mode QCM existe dans le code (`lib/logic/qcm_builder.dart`, `lib/ui/qcm_game_screen.dart`, test `test/qcm_test.dart`) et n'est décrit nulle part dans cette fiche ; `lib/` compte 29 fichiers .dart (24 au constat du 2026-08-06).
+
+**🔒 Hors scope**
+- Voir « Exclus de la V1 » ci-dessus (script Apps Script, format de session, répétition espacée, taux pondéré : toujours exclus).
+
+---
+
+## 5. RÈGLES SPÉCIFIQUES AU PROJET
+
+- Architecture 3 couches uniquement : UI / Logique / Données.
+- Maximum 20 modules (la V1 en compte 16, voir la spec fonctionnelle).
+- Maximum 5 fichiers de documentation.
+- Zéro structure créée « pour le futur » : rien dans le code ni dans le template pour les évolutions ci-dessus tant qu'elles ne sont pas lancées.
+- Stack : selon `STACK_STANDARD`. Contrainte technique dérivée : un stockage local persistant (cartes + statistiques) est nécessaire pour le jeu hors-ligne.
+
+---
+
+## 6. DÉCISIONS FIGÉES
+
 - Identité d'une carte = un ID figé, pré-rempli dans le template, composé d'un code d'onglet + un numéro (ex. `EN-42`). Permet de corriger une faute de frappe sans perdre les statistiques.
 - Le Sheet est en lecture seule côté application.
 - L'état « intégré / pas intégré » vit dans l'application, pas dans le Sheet.
@@ -111,14 +175,53 @@ Décisions actées (chantier A) :
   application ». Détail des règles de fusion/conflit : point ouvert A4
   ci-dessus, à trancher avant codage de A4.
 
-## Contraintes de conception
-- Architecture 3 couches uniquement : UI / Logique / Données.
-- Maximum 20 modules (la V1 en compte 16, voir la spec fonctionnelle).
-- Maximum 5 fichiers de documentation.
-- Zéro structure créée « pour le futur » : rien dans le code ni dans le template pour les évolutions ci-dessus tant qu'elles ne sont pas lancées.
-- Stack : selon `STACK_STANDARD`. Contrainte technique dérivée : un stockage local persistant (cartes + statistiques) est nécessaire pour le jeu hors-ligne.
+---
 
-## Audit de reprise (2026-08-06)
+## 7. FICHIERS DE DOCUMENTATION
+
+| Fichier | Statut | Note |
+|---|---|---|
+| PROJET_CONTEXTE.md | ✅ Obligatoire | |
+| CHANGELOG.md | ✅ Obligatoire | |
+| CLAUDE.md | ✅ Présent | |
+| README.md | ✅ Présent | description réelle du projet (constat du 2026-12-16) |
+| SPEC_FONCTIONNELLE.md | ✅ Présent | |
+| TEMPLATE_GOOGLE_SHEET.md | ✅ Présent | modèle de Sheet |
+
+Maximum 5 fichiers .md (hors graphify-out/) : 6 présents, **à vérifier** (À trancher par Kinder : en archiver un ?).
+
+
+---
+
+## 8. SESSION EN COURS
+
+**Graphify :** ☐ GRAPH_REPORT.md présent (daté du 2026-09-07, en retard sur le dernier commit : mise à jour à l'étape 8 de la mission « Remise à plat des fiches »)
+**Objectif de la session :** aucune session ouverte
+**Fichiers concernés :** —
+**Hors scope cette session :** —
+**Résultat fin de session :** —
+**Graphe mis à jour :** ☐ Non
+
+
+---
+
+## 9. BACKLOG
+
+> Missions à venir, numérotées dans l'ordre où elles passeront.
+
+1. Mission « V2 (retours post-publication, 2026-09-10) » — En attente : validation par Kinder des étapes A, B, D puis C (ordre prévu A, B, D, C), chacune codée et « En vérification ». À trancher par Kinder : les valider, ou mettre la V2 en pause ? Étapes et critères :
+
+```
+  Étape : A Base de données mère dans l'app — En vérification — critère : dans l'appli, j'ajoute une carte via « Mes cartes », j'importe ensuite un fichier Excel puis choisis « Ajouter » dans l'aperçu : ma carte est toujours là et les cartes du fichier s'ajoutent sans en supprimer ; « Ma base actuelle » exporte toutes mes cartes
+  Étape : B Multi-langues — En vérification — critère : après import d'un fichier avec deux langues étrangères (colonne Langue), l'écran de paramétrage d'une partie propose les deux paires et une partie ne montre que les cartes de la paire choisie
+  Étape : D Écran d'accueil pédagogique au premier lancement — En vérification — critère : au tout premier lancement (appli neuve ou données effacées) un écran d'explication s'affiche avant l'accueil ; aux lancements suivants il n'apparaît plus
+  Étape : C Identité visuelle et organisation en blocs — En vérification (codée le 2026-09-11, dans la 1.1.0) — critère : sur chaque écran (Accueil, Mes cartes, Statistiques, Paramètres, Jeu), les contenus sont regroupés en blocs et la même identité visuelle (couleurs, titres, boutons) est reconnaissable d'un écran à l'autre, vérifié par captures
+IDÉES PARQUÉES :
+  (aucune)
+```
+
+### Audit de reprise (2026-08-06), annoté le 2026-12-16
+
 **Constat :**
 - `lib/` compte **24 fichiers .dart** (data: 6, logic: 6, ui: 9, + app_state/models/main), contre les **16 modules annoncés** dans ce fichier — écart à vérifier (le décompte a-t-il changé de définition, ou le document est-il resté figé depuis U7 le 28/07 ?). Reste sous le plafond de 20 *modules* si "module" ≠ "fichier", à clarifier.
 - **Aucun dépôt git initialisé** (`git status` → "not a git repository") alors que le projet est mature : clé de signature Android présente (`flashcard-upload.jks`), assets Play Store prêts (`store/feature-graphic.png`, `store/play-store-icon.png`, `store/privacy`). Absence de contrôle de version = risque réel de perte de travail avant publication.
@@ -136,15 +239,13 @@ Décisions actées (chantier A) :
 
 ---
 
-## 9. BACKLOG
+**Annotation du 2026-12-16 (relevé sur le terrain, texte ci-dessus conservé)** : le dépôt git existe (branche master, dépôt Kinder2149/FlashCard_Memory) ; `CHANGELOG.md` existe ; le README décrit le projet ; `graphify-out/` existe (daté du 2026-09-07) ; le projet est publié sur le Play Store depuis le 2026-08-28. Reste ouvert : l'écart de décompte des fichiers .dart (29 aujourd'hui) avec `SPEC_FONCTIONNELLE.md` (à vérifier).
 
-### Sorti du bloc STATUT le 2026-12-12
+---
 
-MISSION : V2 (retours post-publication, 2026-09-10) — En attente
-  Étape : A Base de données mère dans l'app — En vérification — critère : dans l'appli, j'ajoute une carte via « Mes cartes », j'importe ensuite un fichier Excel puis choisis « Ajouter » dans l'aperçu : ma carte est toujours là et les cartes du fichier s'ajoutent sans en supprimer ; « Ma base actuelle » exporte toutes mes cartes
-  Étape : B Multi-langues — En vérification — critère : après import d'un fichier avec deux langues étrangères (colonne Langue), l'écran de paramétrage d'une partie propose les deux paires et une partie ne montre que les cartes de la paire choisie
-  Étape : D Écran d'accueil pédagogique au premier lancement — En vérification — critère : au tout premier lancement (appli neuve ou données effacées) un écran d'explication s'affiche avant l'accueil ; aux lancements suivants il n'apparaît plus
-  Étape : C Identité visuelle et organisation en blocs — En vérification (codée le 2026-09-11, dans la 1.1.0) — critère : sur chaque écran (Accueil, Mes cartes, Statistiques, Paramètres, Jeu), les contenus sont regroupés en blocs et la même identité visuelle (couleurs, titres, boutons) est reconnaissable d'un écran à l'autre, vérifié par captures
-IDÉES PARQUÉES :
-  (aucune)
-*(Bloc ajouté le 2026-10-30, validé par Kinder. Ordre prévu des chantiers : A, B, D, C. Tri du 2026-11-10 : statuts et critères d'étapes écrits d'après le plan V2 ci-dessous ; A, B et D sont codés, validation par Kinder à confirmer.)*
+## 10. TESTS ET BANC D'ESSAI
+
+- Commandes : `flutter test` (tests dans `test/` : fusion additive, jeu, lien, QCM, synchronisation, import Excel).
+- Résumé du dernier N3 de `main` : à vérifier
+- Rouges connus : à vérifier
+- Ouvrir en mode démonstration : à vérifier
